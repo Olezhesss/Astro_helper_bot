@@ -1,6 +1,9 @@
+import os
+os.environ["GDAL_CACHEMAX"] = "8"
+os.environ["GDAL_DISABLE_READDIR_ON_OPEN"] = "EMPTY_DIR"
+
 import asyncio
 import json
-import os
 import random
 import re
 from typing import Any
@@ -22,8 +25,6 @@ from text_messages.bot_mes import *
 router = Router()
 load_dotenv()
 OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY")
-
-dataset = rasterio.open(pollution_path)
 
 
 # === Helper функции для получения языка и текстов ===
@@ -449,12 +450,13 @@ async def sky(message: Message):
         else:
             return get_localized_text("POLLUTION_HUGE", user_id) or huge_p
 
+    brightness = None
     try:
-        for val in dataset.sample([(lon, lat)]):
-            brightness = float(val[0])
+        with rasterio.open(pollution_path) as dataset:
+            val = next(dataset.sample([(lon, lat)]))[0]
+            brightness = float(val)
     except Exception as e:
         print(f"Ошибка чтения растра засветки: {e}")
-        brightness = None
 
     pollution_message = ""
     if brightness is not None:
