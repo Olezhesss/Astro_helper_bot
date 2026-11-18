@@ -1,0 +1,134 @@
+{
+  "START_MESSAGE": "Hello! 👋\nI'm \"Look at the Sky\" — your assistant in the world of astronomy.\n\n🔭 I'll tell you what's interesting in the sky today (considering the weather!):\n— Where to find planets in the solar system,\n— When the ISS will fly by,\n— Whether the Moon is visible.\n\n🧠 You can learn new things through short facts and mini-quizzes.\n\n📍 To get started, provide your location.\n\n",
+  
+  "HELP_MESSAGE": "❓ *Help for \"Look at the Sky\" Bot*\n\n📍 First, tell me your city — just write it in the chat.\n\nMain commands:\n🔭 /sky — what's visible in the sky today\n📚 /learn — interesting fact or quiz\n🌦️ /weather — current weather in your city\n⚙️ /gps — change your location",
+  
+  "GPS_MESSAGE": "Please share your location by tapping the button below:",
+  "GPS_BUTMESSAGE": "📍 Share my location",
+  "GPS_SUCCESS": "✅ Coordinates saved!",
+  
+  "WEATHER_ERROR": "⚠️ Coordinates not found. Please share your location first using /gps.",
+  "APIWEATHER_ERROR": "❌ Failed to get weather. Please try again later.",
+  
+  "STTO": "Hello from Kharkiv 😏",
+  
+  "NOW_PL": "🌌 Celestial objects visible now:",
+  "NO_PL": "🌌 No planets are visible above the horizon at the moment.",
+  
+  "POLLUTION_BEST": "🌌 Excellent sky — Milky Way visible with over 5000 stars, almost pitch black",
+  "POLLUTION_NORM": "✨ Dark sky, thousands of stars visible, Milky Way noticeable but faint",
+  "POLLUTION_MODERATE": "🌃 Moderate light pollution — only the brightest stars visible",
+  "POLLUTION_BIG": "🏙 Heavy light pollution — only planets and Moon visible",
+  "POLLUTION_HUGE": "💡 Severe light pollution — Moon barely visible",
+  
+  "PLANET_NAMES": {
+    "Sun": "Sun",
+    "Moon": "Moon",
+    "Mercury": "Mercury",
+    "Venus": "Venus",
+    "Mars": "Mars",
+    "Jupiter": "Jupiter",
+    "Saturn": "Saturn",
+    "Uranus": "Uranus",
+    "Neptune": "Neptune",
+    "Pluto": "Pluto"
+  },
+  
+  "CONSTELLATION_NAMES": {
+    "Virgo": "Virgo",
+    "Libra": "Libra",
+    "Sagittarius": "Sagittarius",
+    "Gemini": "Gemini",
+    "Aquarius": "Aquarius",
+    "Taurus": "Taurus",
+    "Pisces": "Pisces",
+    "Capricornus": "Capricornus"
+  },
+  
+  "BUT_WEATHER": "🌆 Check weather",
+  "BUT_SKY": "🌌 Visible planets and light pollution",
+  "BUT_GPS": "📍 Share new location",
+  "BUT_FACTS": "😲 Learn interesting fact",
+  "BUT_LEARN": "📰 Read articles",
+  "BUT_APOD": "🔭 Astronomy Picture of the Day",
+  "BUT_LANG": "🌐 Change language",
+  
+  "LEARN_TOPICS": [
+    {"title": "What is the Universe?", "url": "https://telegra.ph/CHto-takoe-Vselennaya-Tvoj-kosmicheskij-dom-11-07"},
+    {"title": "The Milky Way", "url": "https://telegra.ph/Mlechnyj-Put-Nash-kosmicheskij-gorod-dom-02-10"},
+    {"title": "Solar System", "url": "https://telegra.ph/Solnechnaya-sistema-nash-kosmicheskij-kvartal-02-10"},
+    {"title": "How do stars form and die?", "url": "https://telegra.ph/Kak-poyavlyayutsya-i-umirayut-zvyozdy-Kosmicheskie-fabriki-cveta-02-10"},
+    {"title": "Comets, asteroids and meteors", "url": "https://telegra.ph/Komety-asteroidy-i-meteory--kosmicheskie-stranniki-02-10"},
+    {"title": "Our Moon", "url": "https://telegra.ph/Luna-nash-vechnyj-sputnik-02-11"}
+  ],
+  
+  "SPACE_FACTS": [
+    "The Sun makes up about 99.86% of the total mass of the Solar System.",
+    "Light from the Sun reaches Earth in about 8 minutes and 20 seconds.",
+    "Mars is known as the 'Red Planet' due to iron oxide on its surface.",
+    "Jupiter is the most massive planet in the Solar System.",
+    "Saturn has thousands of rings, but they are very thin.",
+    "Venus rotates around its axis in the opposite direction compared to Earth.",
+    "The Moon has 'seas', but these are just dark basaltic plains.",
+    "Temperature on Mercury can vary from −173°C at night to 427°C during the day.",
+    "Neutron stars are so dense that a teaspoon of their material would weigh a billion tons.",
+    "Black holes are so massive that even light cannot escape them.",
+    "Uranus rotates on its side relative to its orbit.",
+    "Comets are made of ice, dust, and frozen gases.",
+    "Pulsars are rapidly rotating neutron stars that emit radio signals.",
+    "Andromeda Galaxy is the nearest large galaxy to the Milky Way.",
+    "The Cosmic Microwave Background is an echo of the Big Bang.",
+    "The speed of light in vacuum is approximately 299,792 km/s.",
+    "Venus has no magnetic field, unlike Earth.",
+    "The Milky Way contains about 100–400 billion stars.",
+    "Asteroids may be remnants of planetesimals from the early Solar System.",
+    "Quasars are active nuclei of distant galaxies with incredible brightness.",
+    "Light from distant stars we see may have traveled for millions of years.",
+    "Gravitational waves were first detected in 2015.",
+    "Jupiter and Saturn have rain made of metallic hydrogen.",
+    "Europa, a moon of Jupiter, may hide an ocean of water beneath its ice.",
+    "Traces of frozen rivers and lakes have been found on Mars.",
+    "Cosmic vacuum is almost completely devoid of particles and pressure.",
+    "Stars form in nebulae from gas and dust.",
+    "Supernovae are explosions of massive stars at the end of their lives.",
+    "Some exoplanets orbit so close to their star that one side always faces it.",
+    "Dark matter makes up about 27% of the mass of the Universe.",
+    "Dark energy accelerates the expansion of the Universe.",
+    "Venus is the hottest planet, despite not being the closest to the Sun.",
+    "Mars has the highest mountain in the Solar System — Olympus, 21 km high.",
+    "The Sun will become a red giant in about 5 billion years.",
+    "Stars can live from millions to billions of years depending on their mass.",
+    "The Solar System has Trojan asteroids that orbit with Jupiter.",
+    "Some meteorites contain organic compounds similar to those on Earth.",
+    "Neptune was discovered in 1846 thanks to mathematical calculations.",
+    "Pluto has mountains made of water ice.",
+    "Saturn could float in water if a giant ocean existed.",
+    "Gravity on the Moon is 6 times less than on Earth.",
+    "Cosmic rays are high-energy particles from space.",
+    "Interstellar space is not completely empty, there is rare gas and dust.",
+    "Some comets have orbits lasting thousands of years.",
+    "The closest star to the Sun is Proxima Centauri, 4.24 light-years away.",
+    "Astronomers use the spectrum of light to determine the composition of stars.",
+    "Supermassive black holes exist at the centers of most galaxies.",
+    "The Great Red Spot on Jupiter is a giant storm lasting for hundreds of years.",
+    "Solar flares can affect space weather around Earth."
+  ],
+  
+  "ERROR_MESSAGES": {
+    "timeout": "⏳ OpenWeather server is not responding.",
+    "connection_error": "❌ Connection error with OpenWeather.",
+    "http_error": "⚠ Request error — possibly incorrect data.",
+    "generic_error": "⚠ Unexpected error:"
+  },
+  
+  "SKY_DIRECTIONS": {
+    "N": "N",
+    "NE": "NE",
+    "E": "E",
+    "SE": "SE",
+    "S": "S",
+    "SW": "SW",
+    "W": "W",
+    "NW": "NW"
+  }
+}

@@ -2,8 +2,10 @@ import json
 import os
 from typing import Any, Dict, List, Optional, Tuple
 
-# Путь к файлу с пользователями
-DEFAULT_PATH = "users.json"
+# Путь к файлу с пользователями — берём из переменной окружения,
+# если её нет, используем локальный файл (для разработки на своём компьютере)
+STORAGE_DIR = os.getenv("STORAGE_DIR", ".")
+DEFAULT_PATH = os.path.join(STORAGE_DIR, "users.json")
 
 # Загрузка всех пользователей
 def load_users(path: str = DEFAULT_PATH) -> Dict[str, Any]:
@@ -55,6 +57,23 @@ def find_by_field(field: str, value: Any, path: str = DEFAULT_PATH) -> List[Tupl
             res.append((uid, u))
     return res
 
-# Загрузка интересных фактов
-with open("int_facts.json", "r", encoding="utf-8") as f:
-    space_facts = json.load(f)
+# Загрузка интересных фактов (Добавили try/except на случай, если файла нет при запуске)
+space_facts: List[str] = []
+try:
+    with open("int_facts.json", "r", encoding="utf-8") as f:
+        space_facts = json.load(f)
+except Exception as e:
+    print(f"⚠️ Предупреждение: Не удалось загрузить int_facts.json: {e}")
+    space_facts = ["Космос прекрасен! ✨"] # Заглушка
+
+# Загрузка словаря по языку
+def load_localization(language: str = "ru") -> Dict[str, Any]:
+    """Загружает словарь сообщений для выбранного языка"""
+    if language == "en":
+        try:
+            with open("eng_mode.json", "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"⚠️ Ошибка загрузки локализации eng_mode.json: {e}")
+            return {}
+    return {}
